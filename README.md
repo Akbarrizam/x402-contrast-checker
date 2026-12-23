@@ -104,3 +104,5 @@ npx -y @wasit-dev/cli@0.8.0 run --read-only --env mainnet
 ## License
 
 MIT. See `LICENSE`.
+
+Tested on Stellar testnet with Wasit 0.8.0.
