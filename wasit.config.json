@@ -25,7 +25,7 @@
       "rpcUrl": "https://mainnet.sorobanrpc.com",
       "maxRunUsd": 1,
       "pinned": {
-        "payTo": "GAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWHF",
+        "payTo": "GCNDLX3TGAHTMG2B7KLH6Z3QGCMX7W3BHO7BS6UWFWNON5EYPS4SI3ZK",
         "asset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75"
       }
     }
